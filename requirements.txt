@@ -1,0 +1,19 @@
+numpy>=1.26
+scipy>=1.11
+opencv-python>=4.10
+PyYAML>=6.0
+tqdm>=4.66
+Pillow>=10.0
+pytest>=8.0
+
+# Optional for extended workflows:
+# pandas>=2.0
+# matplotlib>=3.8
+# torch>=2.2
+# torchvision>=0.17
+# clip-anytorch>=2.6
+# faiss-cpu>=1.8
+# scikit-learn>=1.4
+# scikit-image>=0.22
+# joblib>=1.3
+

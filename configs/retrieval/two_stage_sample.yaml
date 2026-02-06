@@ -1,0 +1,19 @@
+paths:
+  first_stage_dir: ../../data/sample/rabbit_min/img
+  candidate_dir: ../../data/sample/rabbit_min/img
+  query_image: ../../data/sample/rabbit_min/vs_img/15_10_10.pgm
+  output_json: ../../outputs/search/two_stage_result.json
+
+search:
+  ext: pgm
+  out_size: 32
+  roi_size: 16
+  canny_low: 30
+  canny_high: 120
+  r_delta: 0
+  phi_delta: 2
+  theta_delta: 2
+  clip_weight: 0.8
+  use_clip: false
+  device: cpu
+

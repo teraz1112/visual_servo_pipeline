@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+outputs/
+logs/
+tmp/
+*.log
+
+# Generated experimental artifacts
+**/cand50/
+**/top5/
+**/*_roi.jpg
+**/edge1.jpg
+**/edge2.jpg
+**/roi1.jpg
+**/roi2.jpg
+
+# Model / feature caches
+**/*.npy
+**/*.pkl
+**/clip_feats.npy
+**/clip_paths.pkl
+**/pca_clip.pkl
+
+# Large/raw assets (keep only curated sample)
+data/raw/
+!data/sample/
+!data/sample/**
+
+# Secrets
+.env
+.env.*
+*.key
+*.token
+secrets.*
+

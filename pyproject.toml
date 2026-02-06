@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+markers = [
+  "smoke: fast end-to-end sanity checks",
+]
+testpaths = ["tests"]
+

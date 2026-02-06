@@ -1,0 +1,2 @@
+"""Image retrieval pipeline modules."""
+

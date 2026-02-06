@@ -1,0 +1,8 @@
+batch:
+  mode: straight
+  start: [15, 9, 9]
+  goal: [15, 11, 11]
+  radius: 15
+  max_nodes: 4
+  jacobian_config: ../servo/rabbit_rgb_sample.yaml
+

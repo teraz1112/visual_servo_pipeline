@@ -1,0 +1,21 @@
+dataset:
+  image_dir: ../../data/sample/rabbit_min/img
+  ext: pgm
+
+target:
+  r: 15
+  phi: 10
+  theta: 10
+
+jacobian:
+  output_dir: ../../outputs/jacobian
+  roi_size: 8
+  resize_to: null
+  grayscale: true
+  min_neighbors: 8
+  dr_steps: [0]
+  angle_steps: [1]
+  phi_min: 1
+  phi_max: 179
+  theta_mod: 360
+

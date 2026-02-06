@@ -1,0 +1,12 @@
+paths:
+  target_image: ../../data/sample/rabbit_min/img/15_10_10.pgm
+  sample_image: ../../data/sample/rabbit_min/vs_img/15_10_11.pgm
+  jacobian_path: ../../outputs/jacobian/15_10_10.pkl
+  output_json: ../../outputs/ibvs/last_step.json
+
+servo:
+  roi_size: 8
+  resize_sample_to: null
+  grayscale: true
+  gain: 0.5
+
