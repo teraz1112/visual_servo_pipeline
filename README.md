@@ -79,13 +79,6 @@ python -m pytest tests/smoke -m smoke -q
 - 生成ヤコビアンで IBVS 予測が実行できる
 - 二段階検索が結果JSONを出力する
 
-## 既存スクリプトとの対応
-
-- `makeRGBJacob.py` 相当: `src/servo_pipeline/jacobian_builder.py`
-- `IBVS.py` 相当（1ステップ）: `src/servo_pipeline/ibvs_runner.py`
-- `path_finder.py` + `makePathJacob.py` 相当: `src/path_planning/grid_path.py`, `src/servo_pipeline/path_batch.py`
-- `ChamferAndClip.py` / `nodeSearch.py` 相当: `src/retrieval_pipeline/chamfer_clip.py`, `src/retrieval_pipeline/two_stage_search.py`
-
 ## 出力先
 
 実行時の生成物は `outputs/` 配下に出ます（`.gitignore` 済み）。
